@@ -7,14 +7,11 @@ __pycache__/
 venv/
 env/
 
+# Temporary practice files
+demo_notes.txt
+
 # Environment & secrets
 .env
-
-# Generated demo files
-*.csv
-agent_notes.txt
-expenses.json
-demo_notes.txt
 
 # OS / IDE
 .DS_Store
