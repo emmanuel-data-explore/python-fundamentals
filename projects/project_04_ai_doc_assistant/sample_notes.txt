@@ -1,0 +1,5 @@
+DEVFORGE Notes:
+1. Python is a beginner-friendly programming language created by Guido van Rossum.
+2. FastAPI is a modern, fast Python web framework for building REST APIs.
+3. RAG (Retrieval-Augmented Generation) means finding relevant text from your documents first, then sending it to an AI model to answer accurately.
+4. Always use virtual environments or requirements.txt to manage project packages cleanly.
