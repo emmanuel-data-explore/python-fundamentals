@@ -1,9 +1,9 @@
 """
-Helper module used by 09_modules_and_packages.py
+Helper file used by 09_modules_and_packages.py
+This is a simple module (just a normal .py file with reusable code).
 """
 
-def say_hello(name):
-    return f"Hey {name}, imported from helper_tools.py!"
+def say_hello(name):                    # A reusable function
+    return f"Hey {name}, welcome from helper_tools.py!"
 
-APP_VERSION = "1.0.0"
-
+BRAND_NAME = "DEVFORGE"                 # A reusable variable

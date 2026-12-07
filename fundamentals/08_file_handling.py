@@ -1,24 +1,46 @@
 """
-08 - File Handling
-------------------
-Read and write files on your computer using 'with open(...)'.
-Run: python 08_file_handling.py
+============================================================
+DEVFORGE | Building Skills. Forging Solutions.
+Topic 08 : File Handling
+Run      : python fundamentals/08_file_handling.py
+============================================================
+
+File handling lets your program save text to a file and read it back later.
+Modes in open(filename, mode):
+- "w" -> Write  (creates a new file, or overwrites old text)
+- "a" -> Append (adds new text to the end without erasing old text)
+- "r" -> Read   (reads text from an existing file)
 """
 
-from pathlib import Path
+# --- Example 1: Writing to a File ("w") ---
+# 'with open(...) as f' opens the file and closes it safely when done
+with open("demo_notes.txt", "w") as f:
+    f.write("Hello DEVFORGE!\n")        # '\n' moves to the next line
+    f.write("Learning Python is easy.\n")
 
-demo_file = Path(__file__).parent / "demo_notes.txt"
 
-with open(demo_file, "w", encoding="utf-8") as f:
-    f.write("Line 1: Python file handling is super easy!\n")
-    f.write("Line 2: Always use 'with open' so files close safely.\n")
+# --- Example 2: Adding a Line to the End ("a") ---
+with open("demo_notes.txt", "a") as f:  # "a" keeps old text and adds below
+    f.write("Day 1 complete!\n")
 
-with open(demo_file, "a", encoding="utf-8") as f:
-    f.write("Line 3: Appended a new note!\n")
 
-print("--- File Contents ---")
-with open(demo_file, "r", encoding="utf-8") as f:
-    print(f.read())
+# --- Example 3: Reading the File Back ("r") ---
+print("--- Reading demo_notes.txt ---")
+with open("demo_notes.txt", "r") as f:  # Open file in read mode
+    content = f.read()                  # .read() gets all text into 'content'
+    print(content)                      # Print the text on screen
 
-demo_file.unlink()
-print("Demo file cleaned up!")
+
+"""
+Sample Output:
+--------------
+--- Reading demo_notes.txt ---
+Hello DEVFORGE!
+Learning Python is easy.
+Day 1 complete!
+
+Practice Task:
+--------------
+Create a file named "goals.txt", write your name and one goal inside it,
+then open it in "r" mode and print its contents!
+"""
